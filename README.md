@@ -22,32 +22,34 @@ A production-ready, **100% CC0 Public Domain** library of **50 seamless tileable
 
 ## Download (`v1.0.0` Releases)
 
-Download the pre-packaged archive for your engine from the **[GitHub Release `v1.0.0`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/tag/v1.0.0)**:
+Download the pre-packaged archives directly from **[GitHub Release `v1.0.0`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/tag/v1.0.0)**:
 
-| Format | Archive | What's Included |
-|--------|---------|-----------------|
-| **Blender 4.2+ / 5.x Asset Library** | `aiboom-cyber-tokyo-2k-pbr-blender-asset-library-v1.0.0.zip` | Native `cyber_tokyo_2k_pbr.blend` with all 50 Principled BSDF materials marked as Assets, `blender_assets.cats.txt`, custom previews, `blender_manifest.toml`, and all 150 2K PNG maps |
-| **Blender 4.2+ Companion Extension** | `aiboom_cyber_tokyo_pbr-1.0.0.zip` | Lightweight validated Blender Extension that registers or downloads the Asset Library into Blender's Asset Browser in 1 click |
-| **Unity 6 / OpenUPM Package** | `aiboom-cyber-tokyo-2k-pbr-unity-upm-v1.0.0.zip` | `package.json` (`com.aiboom.assets.cybertokyo-pbr`), `Assets/AiboomCyberTokyoPBR/`, and 1-click URP/HDRP/Built-In Material Builder C# script |
-| **Unreal Engine 5 / Fab / Universal** | `aiboom-cyber-tokyo-2k-pbr-universal-v1.0.0.zip` | Clean `Textures/<category>/` hierarchy + `unreal_import_cyber_tokyo_pbr.py` UE5 auto-importer (auto-flips Green Channel `-Y` for DirectX normals & creates 50 Material Instances) |
+| File | Size | What's Included |
+|------|-----:|-----------------|
+| **[`aiboom_cyber_tokyo_pbr-1.0.0.zip`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/v1.0.0/aiboom_cyber_tokyo_pbr-1.0.0.zip)** | `15 KB` | Validated **Blender 4.2+ / 5.x Extension** — downloads and registers all 50 materials into Blender's Asset Browser in 1 click |
+| **[`aiboom-cyber-tokyo-2k-pbr-blender-unity-unreal-setup-v1.0.0.zip`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/v1.0.0/aiboom-cyber-tokyo-2k-pbr-blender-unity-unreal-setup-v1.0.0.zip)** | `10.1 MB` | Native `cyber_tokyo_2k_pbr.blend` (50 marked Principled BSDF Assets + previews + `blender_assets.cats.txt` + `blender_manifest.toml`), Unity `package.json` + 1-click URP/HDRP Material Builder, and UE5 Python auto-importer |
+| **[`aiboom-cyber-tokyo-2k-pbr-01_Wet_Asphalt_Roads-v1.0.0.zip`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/v1.0.0/aiboom-cyber-tokyo-2k-pbr-01_Wet_Asphalt_Roads-v1.0.0.zip)** | `205.0 MB` | Category 01 · Wet Asphalt & Roads (10 materials · 30 lossless 2K PNGs) |
+| **[`aiboom-cyber-tokyo-2k-pbr-02_Concrete_Walls_Alleys-v1.0.0.zip`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/v1.0.0/aiboom-cyber-tokyo-2k-pbr-02_Concrete_Walls_Alleys-v1.0.0.zip)** | `190.2 MB` | Category 02 · Concrete Walls & Alleys (10 materials · 30 lossless 2K PNGs) |
+| **[`aiboom-cyber-tokyo-2k-pbr-03_Neon_Glass_Signage-v1.0.0.zip`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/v1.0.0/aiboom-cyber-tokyo-2k-pbr-03_Neon_Glass_Signage-v1.0.0.zip)** | `142.1 MB` | Category 03 · Neon Glass & Facades (10 materials · 30 lossless 2K PNGs) |
+| **[`aiboom-cyber-tokyo-2k-pbr-04_Metal_Shutters_Industrial-v1.0.0.zip`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/v1.0.0/aiboom-cyber-tokyo-2k-pbr-04_Metal_Shutters_Industrial-v1.0.0.zip)** | `155.1 MB` | Category 04 · Metal Shutters & Industrial (10 materials · 30 lossless 2K PNGs) |
+| **[`aiboom-cyber-tokyo-2k-pbr-05_Roof_Tiles_Wood_Detail-v1.0.0.zip`](https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/v1.0.0/aiboom-cyber-tokyo-2k-pbr-05_Roof_Tiles_Wood_Detail-v1.0.0.zip)** | `184.1 MB` | Category 05 · Roof Tiles, Wood & Tokyo Details (10 materials · 30 lossless 2K PNGs) |
 
 ---
 
 ## Quick Start by Engine
 
 ### Blender 4.2 / 5.x (Asset Browser)
-1. Download and unzip `aiboom-cyber-tokyo-2k-pbr-blender-asset-library-v1.0.0.zip` anywhere on disk.
-2. Open **Edit → Preferences → File Paths → Asset Libraries**, click **`+`**, and select the unzipped folder.
-3. Open **Asset Browser**, switch to **Cyber-Tokyo PBR**, and drag-and-drop any of the 50 wet-calibrated Principled BSDF materials directly onto meshes.
+- **Option A (1-Click Extension):** Install `aiboom_cyber_tokyo_pbr-1.0.0.zip` via *Edit → Preferences → Get Extensions → Install from Disk*, then click **Download 50 2K Materials (CC0)** in the `aiboom PBR` N-panel.
+- **Option B (Manual Offline):** Download `aiboom-cyber-tokyo-2k-pbr-blender-unity-unreal-setup-v1.0.0.zip` + the category ZIPs you need, unzip them into one folder, and add that folder under **Edit → Preferences → File Paths → Asset Libraries**.
 
 ### Unity 6 / Unity 2021.3+ (URP / HDRP / Built-In)
-1. Extract `aiboom-cyber-tokyo-2k-pbr-unity-upm-v1.0.0.zip` into your project (copy `Assets/AiboomCyberTokyoPBR` into `Assets/` or install via Package Manager → *Add package from disk* using `package.json`).
+1. Extract the setup ZIP + desired category ZIPs into `Assets/AiboomCyberTokyoPBR/` (or install via Package Manager using `package.json`).
 2. In the Unity menu bar, run **`Tools → aiboom → Cyber-Tokyo PBR → Generate All 50 Materials`**.
 3. The script configures Normal Map import flags and builds all 50 ready-to-use materials in `Assets/AiboomCyberTokyoPBR/Materials/`.
 
 ### Unreal Engine 5 / Fab
-1. Unzip `aiboom-cyber-tokyo-2k-pbr-universal-v1.0.0.zip`.
-2. Either drag `Textures/` into your Content Browser (remember to enable **Flip Green Channel** on `*_normal.png` for DirectX normal convention and uncheck **sRGB** on `*_roughness.png`), OR run `unreal_import_cyber_tokyo_pbr.py` via **Tools → Execute Python Script** to import and build all 50 PBR Materials automatically.
+1. Extract the setup ZIP + category ZIPs into one folder.
+2. Either drag `textures/` into your Content Browser (enable **Flip Green Channel** on `*_normal.png` for DirectX normals and uncheck **sRGB** on `*_roughness.png`), OR run `unreal_import_cyber_tokyo_pbr.py` via **Tools → Execute Python Script** to import and wire all 50 PBR Materials automatically.
 
 ### Three.js / WebGL / Godot
 - Normal maps follow standard **OpenGL (`+Y` up)** tangent space — ready out of the box for Three.js `MeshStandardMaterial`, Babylon.js, and Godot 4 `StandardMaterial3D`!

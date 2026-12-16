@@ -17,9 +17,16 @@ from bpy.props import StringProperty
 from bpy.types import AddonPreferences, Operator, Panel
 
 LIBRARY_NAME = "Cyber-Tokyo 2K PBR (aiboom)"
-RELEASE_ZIP_URL = (
-    "https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/"
-    "v1.0.0/aiboom-cyber-tokyo-2k-pbr-blender-asset-library-v1.0.0.zip"
+RELEASE_BASE_URL = (
+    "https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack/releases/download/v1.0.0/"
+)
+RELEASE_ARCHIVES = (
+    "aiboom-cyber-tokyo-2k-pbr-blender-unity-unreal-setup-v1.0.0.zip",
+    "aiboom-cyber-tokyo-2k-pbr-01_Wet_Asphalt_Roads-v1.0.0.zip",
+    "aiboom-cyber-tokyo-2k-pbr-02_Concrete_Walls_Alleys-v1.0.0.zip",
+    "aiboom-cyber-tokyo-2k-pbr-03_Neon_Glass_Signage-v1.0.0.zip",
+    "aiboom-cyber-tokyo-2k-pbr-04_Metal_Shutters_Industrial-v1.0.0.zip",
+    "aiboom-cyber-tokyo-2k-pbr-05_Roof_Tiles_Wood_Detail-v1.0.0.zip",
 )
 REPO_URL = "https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack"
 AIBOOM_URL = "https://aiboom.ai"
@@ -100,23 +107,27 @@ class AIBOOM_CT_OT_DownloadLibrary(Operator):
 
         def worker():
             _download_state["running"] = True
-            _download_state["status"] = "Downloading from GitHub Release v1.0.0..."
+            total_parts = len(RELEASE_ARCHIVES)
             try:
-                def reporthook(count, block_size, total_size):
-                    if total_size > 0:
-                        pct = min(100.0, (count * block_size * 100.0) / total_size)
-                        _download_state["progress"] = pct
-                        _download_state["status"] = f"Downloading... {pct:.1f}%"
+                for idx, fname in enumerate(RELEASE_ARCHIVES, start=1):
+                    url = RELEASE_BASE_URL + fname
+                    _download_state["status"] = f"Downloading {idx}/{total_parts}..."
 
-                urllib.request.urlretrieve(RELEASE_ZIP_URL, str(zip_path), reporthook=reporthook)
-                _download_state["status"] = "Extracting 150 2K PBR maps..."
-                with zipfile.ZipFile(str(zip_path), "r") as zf:
-                    zf.extractall(str(target))
-                zip_path.unlink(missing_ok=True)
+                    def reporthook(count, block_size, total_size, i=idx):
+                        if total_size > 0:
+                            pct = min(100.0, (count * block_size * 100.0) / total_size)
+                            _download_state["progress"] = pct
+                            _download_state["status"] = f"Part {i}/{total_parts}: {pct:.0f}%"
+
+                    urllib.request.urlretrieve(url, str(zip_path), reporthook=reporthook)
+                    _download_state["status"] = f"Extracting {idx}/{total_parts}..."
+                    with zipfile.ZipFile(str(zip_path), "r") as zf:
+                        zf.extractall(str(target))
+                    zip_path.unlink(missing_ok=True)
 
                 def finish_on_main():
                     register_asset_library_path(str(target))
-                    _download_state["status"] = "Installed & registered in Asset Browser!"
+                    _download_state["status"] = "Installed 50 materials in Asset Browser!"
                     return None
 
                 bpy.app.timers.register(finish_on_main, first_interval=0.1)
