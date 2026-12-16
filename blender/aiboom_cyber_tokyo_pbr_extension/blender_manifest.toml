@@ -1,0 +1,28 @@
+schema_version = "1.0.0"
+
+id = "aiboom_cyber_tokyo_pbr"
+version = "1.0.0"
+name = "Cyber-Tokyo 2K PBR Library (50 CC0)"
+tagline = "50 free CC0 2K Cyber-Tokyo PBR materials for Asset Browser"
+maintainer = "aiboom AI Studio <support@aiboom.ai>"
+type = "add-on"
+website = "https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack"
+
+tags = ["Material", "3D View", "Import-Export"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+network = "Download free CC0 2K Cyber-Tokyo PBR pack from GitHub"
+files = "Extract and register the PBR library in Blender Preferences"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  ".DS_Store",
+]

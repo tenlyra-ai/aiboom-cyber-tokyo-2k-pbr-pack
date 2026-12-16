@@ -1,0 +1,8 @@
+VERSION 1
+
+e1433a30-6d66-581c-89ff-7e2a10dfacc8:Cyber-Tokyo PBR:Cyber-Tokyo PBR
+ac214d60-4fca-5414-a834-6e7b15ad16ed:Cyber-Tokyo PBR/01 Wet Asphalt & Roads:01 Wet Asphalt & Roads
+38a06aec-b635-5014-8606-db1ca72dc0b5:Cyber-Tokyo PBR/02 Concrete Walls & Alleys:02 Concrete Walls & Alleys
+93c01f26-25e4-5ac0-b554-bdb00b4851f4:Cyber-Tokyo PBR/03 Neon Glass & Signage:03 Neon Glass & Signage
+34b23f44-3603-5635-9767-d5ece19b66eb:Cyber-Tokyo PBR/04 Metal Shutters & Industrial:04 Metal Shutters & Industrial
+c6f1b274-493b-5b6c-9c4b-8a2045057bb0:Cyber-Tokyo PBR/05 Roof Tiles, Wood & Detail:05 Roof Tiles, Wood & Detail

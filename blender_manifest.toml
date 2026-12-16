@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "aiboom_cyber_tokyo_2k_pbr"
+version = "1.0.0"
+name = "Cyber-Tokyo Rain & Neon 2K PBR Materials (50 CC0)"
+tagline = "50 seamless 2K Cyber-Tokyo PBR materials (CC0) by aiboom"
+maintainer = "aiboom AI Studio <support@aiboom.ai>"
+type = "asset-library"
+website = "https://github.com/tenlyra-ai/aiboom-cyber-tokyo-2k-pbr-pack"
+
+tags = ["Material", "Architecture", "Urban"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:CC0-1.0",
+]
